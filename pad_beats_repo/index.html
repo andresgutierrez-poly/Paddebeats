@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Pad de beats · DAVIARENA</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <p class="eyebrow">Fase 2 · Estación opcional</p>
+  <h1>Pad de beats</h1>
+  <p class="sub" id="sub">Las notas caen: tócalas justo en el círculo. Lo que aciertas queda sonando y así armas el beat.</p>
+  <div class="modes"><span>Modo</span><button class="mod on" data-m="hero">Hero</button><button class="mod" data-m="free">Libre</button></div>
+  <div class="styles"><span>Estilo</span><button class="sty on" data-s="reg">Reggaetón · 95</button><button class="sty" data-s="trap">Trap · 140</button><button class="sty" data-s="per">Perreo · 105</button></div>
+  <div id="free" style="display:none">
+  <div class="meta"><span id="tempo">95 BPM · La menor</span><span id="state">Toca un pad para empezar</span></div>
+  <div class="bar" id="bar"></div>
+  <canvas id="viz" width="1000" height="64"></canvas>
+  <div class="pads" id="pads"></div>
+  <div class="rec">
+    <button class="act main" id="rec">Grabar 30 s</button>
+    <button class="act" id="clear">Parar todo</button>
+    <div class="prog"><i id="prog"></i></div>
+  </div>
+  <p class="msg" id="msg"></p>
+  <div class="out" id="out"><audio id="player" controls></audio></div>
+  </div>
+  <div id="hero">
+   <div class="hhud"><div><b id="hRound">Listo</b><span id="hNew">Arma el beat capa por capa</span></div><button class="hx" id="hExit">✕</button><div class="hs"><em id="hScore">0</em><small id="hCombo">x1</small></div></div>
+   <div class="hwrap"><canvas id="hc" width="800" height="480"></canvas><div class="hov" id="hOv"></div></div>
+   <div class="hpads" id="hPads"></div>
+   <div class="htools"><button class="act" id="hMix">Otros sonidos</button><button class="act" id="hStop">Reiniciar</button></div>
+  </div>
+  <p class="note">Prototipo con sonidos sintetizados en el navegador. Teclado: 1–8 o A S D F J K L Ñ. Los beats finales se producen aparte y reemplazan a estos; no usan samples de terceros ni de la banda.</p>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
